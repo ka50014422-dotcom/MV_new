@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่โรงเรียน 3 มิติ — โรงเรียนอนุบาลกาฬสินธุ์",
+  "description": "เว็บแอปพลิเคชันแผนที่โรงเรียน 3 มิติแบบโต้ตอบได้ สไตล์ Low-Poly สีสันสดใส ของโรงเรียนอนุบาลกาฬสินธุ์ พร้อมระบบนำทางอาคารและโหมดกลางวัน-กลางคืน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
